@@ -1,0 +1,119 @@
+
+<!-- Data detail list -->
+ 
+<table>
+   <thead>
+      <tr>
+         <td>Name</td>
+         <td>Price</td>
+         <td>Payment</td>
+         <td>Status</td>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td>Star Refrigerator</td>
+         <td>$1300</td>
+         <td>Paid</td>
+         <td><span class="status-delivered">Delivered</span></td>
+      </tr>
+      <tr>
+         <td>Window Coolers</td>
+         <td>$891</td>
+         <td>Due</td>
+         <td><span class="status-pending">Pending</span></td>
+      </tr>
+      <tr>
+         <td>Speakers</td>
+         <td>$641</td>
+         <td>Paid</td>
+         <td><span class="status-return">Return</span></td>
+      </tr>
+      <tr>
+         <td>Lenovo Laptop</td>
+         <td>$125</td>
+         <td>Paid</td>
+         <td><span class="status-progress">In Progress</span></td>
+      </tr>
+      <tr>
+         <td>Apple Watch</td>
+         <td>$1150</td>
+         <td>Paid</td>
+         <td><span class="status-delivered">Delivered</span></td>
+      </tr>
+      <tr>
+         <td>Wall Fan</td>
+         <td>$100</td>
+         <td>Paid</td>
+         <td><span class="status-pending">Pending</span></td>
+      </tr>
+      <tr>
+         <td>Adidas Shoes</td>
+         <td>$520</td>
+         <td>Paid</td>
+         <td><span class="status-return">Return</span></td>
+      </tr>
+      <tr>
+         <td>Denim Shirts</td>
+         <td>$34</td>
+         <td>Due</td>
+         <td><span class="status-progress">In Progress</span></td>
+      </tr>
+      <tr>
+         <td>Casual Shoes</td>
+         <td>$499</td>
+         <td>Paid</td>
+         <td><span class="status-pending">Pending</span></td>
+      </tr>
+      <tr>
+         <td>Wall Fan</td>
+         <td>$100</td>
+         <td>Paid</td>
+         <td><span class="status-pending">Pending</span></td>
+      </tr>
+      <tr>
+         <td>Denim Shirts</td>
+         <td>$34</td>
+         <td>Due</td>
+         <td><span class="status-progress">In Progress</span></td>
+      </tr>
+   </tbody>
+</table>
+
+
+<!-- New Customers  -->
+
+<table>
+   <tr>
+      <td width="60px"><div class="imgBx"><img src="img/img1.jpg"></div></td>
+      <td><h4>David<br><span>Italy</span></h4></td>
+   </tr>
+   <tr>
+      <td><div class="imgBx"><img src="img/img2.jpg"></div></td>
+      <td><h4>Muhammd<br><span>Pakistan</span></h4></td>
+   </tr>
+   <tr>
+      <td><div class="imgBx"><img src="img/img3.jpg"></div></td>
+      <td><h4>Amelia<br><span>France</span></h4></td>
+   </tr>
+   <tr>
+      <td><div class="imgBx"><img src="img/img4.jpg"></div></td>
+      <td><h4>Olivia<br><span>Japan</span></h4></td>
+   </tr>
+   <tr>
+      <td><div class="imgBx"><img src="img/img5.jpg"></div></td>
+      <td><h4>Amit<br><span>USA</span></h4></td>
+   </tr>
+   <tr>
+      <td><div class="imgBx"><img src="img/img6.jpg"></div></td>
+      <td><h4>Ali<br><span>Pakistan</span></h4></td>
+   </tr>
+   <tr>
+      <td><div class="imgBx"><img src="img/img7.jpg"></div></td>
+      <td><h4>Diana<br><span>Malaysia</span></h4></td>
+   </tr>
+   <tr>
+      <td><div class="imgBx"><img src="img/img8.jpg"></div></td>
+      <td><h4>Amit<br><span>USA</span></h4></td>
+   </tr>
+</table>
